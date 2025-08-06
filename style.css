@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+    background: linear-gradient(270deg, #ff0080, #7928ca, #3ecdba, #0dd42b);
+  background-size: 800% 800%;
+  animation: gradientAnim 15s ease infinite;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+}
+
+.slot-machine {
+  display: flex;
+  background: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.slot {
+  width: 120px;
+  height: 100px;
+  overflow: hidden;
+  margin: 0 8px;
+  border-radius: 20px;
+  background: radial-gradient(circle at center, #222 0%, #000 100%);
+  position: relative;
+  border: 4px solid #555;
+  box-shadow: inset 0 0 10px #000, 0 0 15px #444;
+}
+
+.slot-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  transition: transform 1.2s cubic-bezier(0.3, 0.8, 0.5, 1.2);
+}
+
+.slot-value {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+}
+
+/* Kolory LP */
+.lp-positive {
+  color: #00cfff;
+}
+
+.lp-negative {
+  color: #ff3b3b;
+}
+
+.slot-machine {
+  display: flex;
+  padding: 20px 30px;
+  background: linear-gradient(to bottom, #1a1a1a, #000);
+  border: 4px solid #888;
+  border-radius: 30px;
+  box-shadow: 0 0 20px #111, inset 0 0 10px #222;
+}
+
+
+/* Guzik */
+.lever-container {
+  position: relative;
+  width: 90px;
+  height: 110px;
+  margin-left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.lever-shaft {
+  width: 8px;
+  height: 100px;
+  background: white;
+  border-radius: 4px;
+  margin-top: 0;
+  transition: transform 0.2s ease;
+}
+
+.lever-handle {
+  width: 100px;
+  height: 100px;
+  background: red;
+  border: 6px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 20px red;
+  transition: transform 0.2s ease;
+}
+
+/* animacja przy pociągnięciu */
+.lever-container.active .lever-shaft {
+  transform: rotate(10deg) translateY(20px);
+}
+
+.lever-container.active .lever-handle {
+  transform: translateY(10px);
+}
+
+
+.lever {
+  width: 60px;
+  height: 60px;
+  background: red;
+  border: 4px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 15px red;
+  position: relative;
+  z-index: 2;
+}
+
+.lever-arm {
+  width: 10px;
+  height: 40px;
+  background: white;
+  position: absolute;
+  top: -40px;
+  left: 25px;
+  border-radius: 5px;
+}
+
+.lp-positive {
+  color: #00bfff; /* jasnoniebieski */
+}
+
+.lp-negative {
+  color: #ff4d4d; /* czerwony */
+}
